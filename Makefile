@@ -4,6 +4,6 @@ ifneq (,$(wildcard .env))
     export
 endif
 
-# Default target to run your script
+# Default target
 run:
-	python check_playlist.py
+	python3 check_playlist.py
